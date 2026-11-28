@@ -13,6 +13,7 @@ System and OS engineering at SoftBank Robotics (Aldebaran), Big Data/ML at HTC R
 - 🛡️ [eudormia.org](https://eudormia.org) — Graceful network degradation for OpenWrt
 - 📄 [CV / Experience](https://lugu.dev/cv/)
 - 🧑‍💻 [GitHub](https://github.com/lugu)
+- 🐘 [Mastodon](https://mastodon.radio/@lugu)
 - 👔 [LinkedIn](https://www.linkedin.com/in/lugu/)
 
 ---
@@ -36,3 +37,5 @@ From [lugu.dev](https://lugu.dev)
     <img alt="GitHub 3D contribution chart" src="https://raw.githubusercontent.com/lugu/lugu/main/profile-3d-contrib/profile-green-animate.svg" />
   </picture>
 </p>
+
+<a rel="me" href="https://mastodon.radio/@lugu"></a>
