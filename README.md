@@ -10,6 +10,7 @@ System and OS engineering at SoftBank Robotics (Aldebaran), Big Data/ML at HTC R
 
 - 🌎 [lugu.dev](https://lugu.dev)
 - 🧠 [essentialist.app](https://essentialist.app) — Local-first Markdown spaced repetition
+- 🛡️ [eudormia.org](https://eudormia.org) — Graceful network degradation for OpenWrt
 - 📄 [CV / Experience](https://lugu.dev/cv/)
 - 🧑‍💻 [GitHub](https://github.com/lugu)
 - 👔 [LinkedIn](https://www.linkedin.com/in/lugu/)
