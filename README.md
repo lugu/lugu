@@ -14,7 +14,7 @@ System and OS engineering at SoftBank Robotics (Aldebaran), Big Data/ML at HTC R
 - 📄 [CV / Experience](https://lugu.dev/cv/)
 - 🧑‍💻 [GitHub](https://github.com/lugu)
 - 🐘 [Mastodon](https://mastodon.radio/@lugu)
-- 👔 [LinkedIn](https://www.linkedin.com/in/ludovic-guegan-4b806638/)
+- 👔 [LinkedIn](https://www.linkedin.com/in/ludovic-guegan/)
 
 ---
 
