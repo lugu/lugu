@@ -1,0 +1,37 @@
+# Ludovic Guegan (`@lugu`)
+
+> Systems, robots, and software that stays yours.
+
+Design minimalist solutions beyond cluttered requirements.
+
+System and OS engineering at SoftBank Robotics (Aldebaran), Big Data/ML at HTC R&D, Air Traffic Management Linux at Thales — currently TL in Security & Privacy SRE at Google (Dublin).
+
+## Links
+
+- 🌎 [lugu.dev](https://lugu.dev)
+- 🧠 [essentialist.app](https://essentialist.app) — Local-first Markdown spaced repetition
+- 📄 [CV / Experience](https://lugu.dev/cv/)
+- 🧑‍💻 [GitHub](https://github.com/lugu)
+- 👔 [LinkedIn](https://www.linkedin.com/in/lugu/)
+
+---
+
+## Latest Writing
+
+From [lugu.dev](https://lugu.dev)
+
+<!-- BLOG-POST-LIST:START -->
+*(Automated via GitHub Actions from `https://lugu.dev/index.xml` once live.)*
+<!-- BLOG-POST-LIST:END -->
+
+---
+
+## Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lugu/lugu/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lugu/lugu/main/profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="GitHub 3D contribution chart" src="https://raw.githubusercontent.com/lugu/lugu/main/profile-3d-contrib/profile-green-animate.svg" />
+  </picture>
+</p>
