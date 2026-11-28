@@ -2,7 +2,7 @@
 
 > Systems, robots, and software that stays yours.
 
-Design minimalist solutions beyond cluttered requirements.
+Minimalist systems beneath cluttered requirements.
 
 System and OS engineering at SoftBank Robotics (Aldebaran), Big Data/ML at HTC R&D, Air Traffic Management Linux at Thales — currently TL in Security & Privacy SRE at Google (Dublin).
 
